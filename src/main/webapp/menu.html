@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Employee Management System</title>
+</head>
+<body>
+
+<h2>Employee Management System</h2>
+
+<form action="add.jsp" method="post">
+    <a href="#" onclick="this.closest('form').submit(); return false;">
+        Add Employee
+    </a>
+</form>
+
+<br>
+
+<form action="EmployeeServlet" method="post">
+    <input type="hidden" name="option" value="ShowAll">
+    <a href="#" onclick="this.closest('form').submit(); return false;">
+        Show All Employees
+    </a>
+</form>
+
+<br>
+
+<form action="EmployeeServlet" method="post">
+    <input type="hidden" name="option" value="LoadSearch">
+    <a href="#" onclick="this.closest('form').submit(); return false;">
+        Search Employee
+    </a>
+</form>
+
+</body>
+</html>
